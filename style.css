@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8fafc;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+h1 {
+  font-size: 3.5rem;
+  color: #0f172a;
+  letter-spacing: -1px;
+  border-bottom: 4px solid #3b82f6;
+  padding-bottom: 8px;
+}
